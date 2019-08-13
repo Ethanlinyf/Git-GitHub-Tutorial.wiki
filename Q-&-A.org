@@ -1,3 +1,3 @@
 1. git commit get fatal error “fatal: CRLF would be replaced by LF in”
-=$ git config --global core.autocrlf false=
-=$ git config --global core.safecrlf false=
+   =$ git config --global core.autocrlf false=
+   =$ git config --global core.safecrlf false=
