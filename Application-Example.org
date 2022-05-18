@@ -1,0 +1,5 @@
+* How to change Git Remote Origin
+To backup/mitigate your Git repository or merge the existing ones, you need to change the git origin to a new URL remote.
+
+git remote set-url <remote_name> <remote_url>: git remote set-url origin git@github.com:Ethanlinyf/Archive-General-Pure-Emacs.git
+git remote -v 
